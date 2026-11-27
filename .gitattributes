@@ -1,0 +1,5 @@
+# src/ is hand-written source and lib/ is the output of scripts/build.mjs; both
+# are committed. Normalise to LF so diffs do not drown in line-ending noise.
+* text=auto eol=lf
+*.png binary
+*.ico binary

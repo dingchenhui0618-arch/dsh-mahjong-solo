@@ -1,0 +1,28 @@
+node_modules/
+.npm-cache/
+coverage/
+*.log
+*.tmp
+*.temp
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
+
+# Never commit credentials, keys or local configuration.
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Local preview and screenshot scratch output (docs/ holds the real screenshots).
+_preview/
+_debug*
+docs/preview-*.html
+docs/*.tmp.png
+docs/*.tmp.jpg
